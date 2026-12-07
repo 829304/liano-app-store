@@ -272,21 +272,21 @@
       "name": "iDuanJu",
       "bundleIdentifier": "com.local.STV",
       "developerName": "my-name-is-alan",
-      "version": "1.0.15b16",
-      "versionDate": "2026-12-06T08:59:51Z",
-      "versionDescription": "### i短剧 v1.0.15\n\n本版本为热修版本，重点修复 **WebDAV Sync v2 大体积书源/附件同步时触发 OOM（`本机同步段无法生成：Failed to allocate ... until OOM`）** 与峰值内存放大问题。\n\n#### Sync v2 同步内存优化与 OOM 修复（Android / iOS）\n- **消除 `prefs` 段全量深拷贝**：修复 Android `SyncV2Archive.prefsOf()` 与 iOS `Sync2Archive.prefsData()` 先序列化整份含数十 MB Base64 书源/插件/附件的归档再删字段导致的巨额单次连续内存分配，改为仅按顶层 `prefs` 键浅拷贝后规范化编码。\n- **压低 Android 双向同步峰值堆内存**：\n  - `SyncV2Flow` 按阶段拆分协程帧，完成远端合并恢复后立即释放云端 `remote.root`，完成分段后立即释放本机归档 `root`，避免多份大附件同时常驻堆内。\n  - `SyncMergeSession.localDoc()` 仅提取三方合并所需字段，跳过未读取的插件/小说/TVBox 附件；Sync v2 导出直接跳过默认排除的 `novel-local.txt` 与 TVBox `.jar` 文件（本地手动 `.idjbackup` 备份不受影响）。\n  - `IdjsFileSet.encode()` 改为预先计算精确字节数并一次性分配单个输出缓冲区，消除大文件集写入时的反复翻倍扩容拷贝。\n  - 为 Android 清单启用 `android:largeHeap=\"true\"`，提高重度书源与多插件用户的同步内存余量。\n\n---\n- **iOS**：包内版本 1.0.15 build 16（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：1079a25dfdc1d99ea4c38d9c86298290d755f64a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47628585730",
+      "version": "1.0.18b19",
+      "versionDate": "2026-12-07T08:37:50Z",
+      "versionDescription": "### i短剧 v1.0.18\n\n本版本为 iOS 界面细节修复版本。\n\n#### iOS 体验修复\n- **移除首页底部 36pt 渐变遮罩层**：去掉 `HomeView` 底部跟随翻页容器宽度的 36pt `LinearGradient` 叠层，消除底部悬浮胶囊导航栏左右两侧露出底色残余的视觉问题，同时保留 `.padding(.bottom, indicator)` 与安全区约束不变。\n\n---\n- **iOS**：包内版本 1.0.18 build 19（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：e2097ad77d8461e6736b6ce77dbe406c5ba1d8da\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47779139088",
       "localizedDescription": "i短剧：免费开源的多源短剧 / 视频 / 漫画聚合播放器，内置 QuickJS 插件沙箱。",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.15-release/STV-1.0.15b16-unsigned.ipa",
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/829304/liano-app-store/main/appicon/iDuanJu.png",
       "tintColor": "#EF4444",
-      "size": 60637483,
+      "size": 60656020,
       "versions": [
         {
-          "version": "1.0.15b16",
-          "date": "2026-12-06T08:59:51Z",
-          "localizedDescription": "### i短剧 v1.0.15\n\n本版本为热修版本，重点修复 **WebDAV Sync v2 大体积书源/附件同步时触发 OOM（`本机同步段无法生成：Failed to allocate ... until OOM`）** 与峰值内存放大问题。\n\n#### Sync v2 同步内存优化与 OOM 修复（Android / iOS）\n- **消除 `prefs` 段全量深拷贝**：修复 Android `SyncV2Archive.prefsOf()` 与 iOS `Sync2Archive.prefsData()` 先序列化整份含数十 MB Base64 书源/插件/附件的归档再删字段导致的巨额单次连续内存分配，改为仅按顶层 `prefs` 键浅拷贝后规范化编码。\n- **压低 Android 双向同步峰值堆内存**：\n  - `SyncV2Flow` 按阶段拆分协程帧，完成远端合并恢复后立即释放云端 `remote.root`，完成分段后立即释放本机归档 `root`，避免多份大附件同时常驻堆内。\n  - `SyncMergeSession.localDoc()` 仅提取三方合并所需字段，跳过未读取的插件/小说/TVBox 附件；Sync v2 导出直接跳过默认排除的 `novel-local.txt` 与 TVBox `.jar` 文件（本地手动 `.idjbackup` 备份不受影响）。\n  - `IdjsFileSet.encode()` 改为预先计算精确字节数并一次性分配单个输出缓冲区，消除大文件集写入时的反复翻倍扩容拷贝。\n  - 为 Android 清单启用 `android:largeHeap=\"true\"`，提高重度书源与多插件用户的同步内存余量。\n\n---\n- **iOS**：包内版本 1.0.15 build 16（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：1079a25dfdc1d99ea4c38d9c86298290d755f64a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47628585730",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.15-release/STV-1.0.15b16-unsigned.ipa",
-          "size": 60637483
+          "version": "1.0.18b19",
+          "date": "2026-12-07T08:37:50Z",
+          "localizedDescription": "### i短剧 v1.0.18\n\n本版本为 iOS 界面细节修复版本。\n\n#### iOS 体验修复\n- **移除首页底部 36pt 渐变遮罩层**：去掉 `HomeView` 底部跟随翻页容器宽度的 36pt `LinearGradient` 叠层，消除底部悬浮胶囊导航栏左右两侧露出底色残余的视觉问题，同时保留 `.padding(.bottom, indicator)` 与安全区约束不变。\n\n---\n- **iOS**：包内版本 1.0.18 build 19（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：e2097ad77d8461e6736b6ce77dbe406c5ba1d8da\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47779139088",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
+          "size": 60656020
         }
       ]
     },
