@@ -31,7 +31,7 @@ jobs:
           PUBLISHED_AT=$(jq -r '.published_at // empty' release_0.json)
           BODY=$(jq -r '.body // ""' release_0.json)
           if [ -z "$IPA_URL" ] || [ -z "$IPA_SIZE" ] || [ -z "$TAG_NAME" ]; then echo "PiliPlus: 未找到 IPA 或版本信息，跳过"; exit 0; fi
-          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "com.bggRGjQaUbCoE.piliplus")) |= (version=$v | versionDate=$d | versionDescription=$body | downloadURL=$url | size=$size | versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
+          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "com.bggRGjQaUbCoE.piliplus")) |= (.version=$v | .versionDate=$d | .versionDescription=$body | .downloadURL=$url | .size=$size | .versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
           echo "PiliPlus: $TAG_NAME / $IPA_SIZE bytes"
       - name: Sync Feather
         run: |
@@ -43,7 +43,7 @@ jobs:
           PUBLISHED_AT=$(jq -r '.published_at // empty' release_1.json)
           BODY=$(jq -r '.body // ""' release_1.json)
           if [ -z "$IPA_URL" ] || [ -z "$IPA_SIZE" ] || [ -z "$TAG_NAME" ]; then echo "Feather: 未找到 IPA 或版本信息，跳过"; exit 0; fi
-          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "com.claration.feather")) |= (version=$v | versionDate=$d | versionDescription=$body | downloadURL=$url | size=$size | versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
+          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "com.claration.feather")) |= (.version=$v | .versionDate=$d | .versionDescription=$body | .downloadURL=$url | .size=$size | .versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
           echo "Feather: $TAG_NAME / $IPA_SIZE bytes"
       - name: Sync PvZ Hybrid
         run: |
@@ -55,7 +55,7 @@ jobs:
           PUBLISHED_AT=$(jq -r '.published_at // empty' release_2.json)
           BODY=$(jq -r '.body // ""' release_2.json)
           if [ -z "$IPA_URL" ] || [ -z "$IPA_SIZE" ] || [ -z "$TAG_NAME" ]; then echo "PvZ Hybrid: 未找到 IPA 或版本信息，跳过"; exit 0; fi
-          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "com.dey410.pvzhybrid")) |= (version=$v | versionDate=$d | versionDescription=$body | downloadURL=$url | size=$size | versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
+          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "com.dey410.pvzhybrid")) |= (.version=$v | .versionDate=$d | .versionDescription=$body | .downloadURL=$url | .size=$size | .versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
           echo "PvZ Hybrid: $TAG_NAME / $IPA_SIZE bytes"
       - name: Sync Kazumi
         run: |
@@ -67,7 +67,7 @@ jobs:
           PUBLISHED_AT=$(jq -r '.published_at // empty' release_3.json)
           BODY=$(jq -r '.body // ""' release_3.json)
           if [ -z "$IPA_URL" ] || [ -z "$IPA_SIZE" ] || [ -z "$TAG_NAME" ]; then echo "Kazumi: 未找到 IPA 或版本信息，跳过"; exit 0; fi
-          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "com.predidit.kazumi")) |= (version=$v | versionDate=$d | versionDescription=$body | downloadURL=$url | size=$size | versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
+          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "com.predidit.kazumi")) |= (.version=$v | .versionDate=$d | .versionDescription=$body | .downloadURL=$url | .size=$size | .versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
           echo "Kazumi: $TAG_NAME / $IPA_SIZE bytes"
       - name: Sync Gopeed
         run: |
@@ -79,7 +79,7 @@ jobs:
           PUBLISHED_AT=$(jq -r '.published_at // empty' release_4.json)
           BODY=$(jq -r '.body // ""' release_4.json)
           if [ -z "$IPA_URL" ] || [ -z "$IPA_SIZE" ] || [ -z "$TAG_NAME" ]; then echo "Gopeed: 未找到 IPA 或版本信息，跳过"; exit 0; fi
-          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "com.gopeed.gopeed")) |= (version=$v | versionDate=$d | versionDescription=$body | downloadURL=$url | size=$size | versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
+          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "com.gopeed.gopeed")) |= (.version=$v | .versionDate=$d | .versionDescription=$body | .downloadURL=$url | .size=$size | .versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
           echo "Gopeed: $TAG_NAME / $IPA_SIZE bytes"
       - name: Sync TiebaPure
         run: |
@@ -91,7 +91,7 @@ jobs:
           PUBLISHED_AT=$(jq -r '.published_at // empty' release_5.json)
           BODY=$(jq -r '.body // ""' release_5.json)
           if [ -z "$IPA_URL" ] || [ -z "$IPA_SIZE" ] || [ -z "$TAG_NAME" ]; then echo "TiebaPure: 未找到 IPA 或版本信息，跳过"; exit 0; fi
-          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "dev.infinityf4p.tiebapure")) |= (version=$v | versionDate=$d | versionDescription=$body | downloadURL=$url | size=$size | versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
+          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "dev.infinityf4p.tiebapure")) |= (.version=$v | .versionDate=$d | .versionDescription=$body | .downloadURL=$url | .size=$size | .versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
           echo "TiebaPure: $TAG_NAME / $IPA_SIZE bytes"
       - name: Sync Cilicili
         run: |
@@ -103,7 +103,7 @@ jobs:
           PUBLISHED_AT=$(jq -r '.published_at // empty' release_6.json)
           BODY=$(jq -r '.body // ""' release_6.json)
           if [ -z "$IPA_URL" ] || [ -z "$IPA_SIZE" ] || [ -z "$TAG_NAME" ]; then echo "Cilicili: 未找到 IPA 或版本信息，跳过"; exit 0; fi
-          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "com.rone89.cilicili")) |= (version=$v | versionDate=$d | versionDescription=$body | downloadURL=$url | size=$size | versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
+          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "com.rone89.cilicili")) |= (.version=$v | .versionDate=$d | .versionDescription=$body | .downloadURL=$url | .size=$size | .versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
           echo "Cilicili: $TAG_NAME / $IPA_SIZE bytes"
       - name: Sync Melox
         run: |
@@ -115,7 +115,7 @@ jobs:
           PUBLISHED_AT=$(jq -r '.published_at // empty' release_7.json)
           BODY=$(jq -r '.body // ""' release_7.json)
           if [ -z "$IPA_URL" ] || [ -z "$IPA_SIZE" ] || [ -z "$TAG_NAME" ]; then echo "Melox: 未找到 IPA 或版本信息，跳过"; exit 0; fi
-          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "azki.moye.MeloX")) |= (version=$v | versionDate=$d | versionDescription=$body | downloadURL=$url | size=$size | versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
+          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "azki.moye.MeloX")) |= (.version=$v | .versionDate=$d | .versionDescription=$body | .downloadURL=$url | .size=$size | .versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
           echo "Melox: $TAG_NAME / $IPA_SIZE bytes"
       - name: Sync Pixiv-SwiftUI
         run: |
@@ -127,7 +127,7 @@ jobs:
           PUBLISHED_AT=$(jq -r '.published_at // empty' release_9.json)
           BODY=$(jq -r '.body // ""' release_9.json)
           if [ -z "$IPA_URL" ] || [ -z "$IPA_SIZE" ] || [ -z "$TAG_NAME" ]; then echo "Pixiv-SwiftUI: 未找到 IPA 或版本信息，跳过"; exit 0; fi
-          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "com.eslzzyl.PixivSwiftUI")) |= (version=$v | versionDate=$d | versionDescription=$body | downloadURL=$url | size=$size | versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
+          jq --arg v "$TAG_NAME" --arg d "$PUBLISHED_AT" --arg body "$BODY" --arg url "$IPA_URL" --argjson size "$IPA_SIZE"             '(.apps[] | select(.bundleIdentifier == "com.eslzzyl.PixivSwiftUI")) |= (.version=$v | .versionDate=$d | .versionDescription=$body | .downloadURL=$url | .size=$size | .versions=[{"version":$v,"date":$d,"localizedDescription":$body,"downloadURL":$url,"size":$size}])'             apps.json > tmp.json && mv tmp.json apps.json
           echo "Pixiv-SwiftUI: $TAG_NAME / $IPA_SIZE bytes"
       - name: Sync Moke
         run: |
