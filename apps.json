@@ -181,28 +181,6 @@
       ]
     },
     {
-      "name": "Open Reading",
-      "bundleIdentifier": "com.miloquinn.openreading",
-      "developerName": "miloquinn",
-      "version": "v3.2.1+261202005",
-      "versionDate": "2026-12-02T08:06:01Z",
-      "versionDescription": "# 元知（Origo X）3.2.1 正式版更新说明\n\n### 品牌焕新与更新体验升级\n- 中文品牌升级为「元知 - AI 知识空间」（桌面「元知」/ 英文 `Origo X`）。\n- 重设计「发现新版本」通透玻璃弹窗，优化版本对比展示与更新日志阅读体验。\n\n### 听书双半屏菜单重构与稳定性加固\n- 重构「听书控制」与「听书设置」双半屏菜单，新增快捷定时胶囊与全局 4 套可切换拖动条样式（粗胶囊 / 极简细条 / 刻度标尺 / 圆头导轨）。\n- 全面加固 iOS 听书后台跨章保活、Keychain 锁屏密钥迁移、云端预加载并发防重发及短句完成死锁修复。\n\n### 书源单行 HTML 正则超时修复\n- 优化书山聚合等单行 HTML 书源 `replaceRegex` 匹配与 HTML 块界隔离，避免回溯超时与跨段误删正文，超时后自动优雅降级保留正文。\n\n### 多端云同步实时推送与阅读进度一致性\n- 新增 V3 云同步前台实时事件推送通道，支持多端切书与阅读进度实时更新。\n- 打开书籍时非阻塞检查云端最新进度并支持底部「跳转」胶囊提示，优化冷启动流畅度，并对齐 V3 云空间明细巡检与「AI 文件」分类展示文案。\n\n### 阅读排版、查词翻译与下载优化\n- 支持可变字体 `300–700` 按步长 `10` 精细调节字重，完善文本行高与排版缓存一致性。\n- 书源阅读器与本地阅读器在「上下滚动」模式下的 TTS 朗读切句改为共享原地平滑跟随，消除切句白屏与加载闪烁。\n- 阅读器正文长按查词与翻译升级为极简半屏交互，支持系统词典与系统翻译一步直达及长按切换引擎，并修复同页二次选区动作卡死问题。\n- 优化在线书籍下载并发通道与重试恢复，下载任务页支持失败原因展示、一键重试与清理已完成任务。\n\n### AI 书源诊断修复、桌面小组件与更新渠道\n- 发现页书源加载失败卡片新增「用 AI 诊断并修复书源」直达入口，书架下拉刷新检查书源更新失败改为静默重试，排行榜支持屏蔽读者并升级独立「排行榜设置」页面。\n- 新增 iOS WidgetKit 与 Android AppWidget 四款桌面/锁屏小组件与多款 Liquid Glass 应用图标；Android 直装端「设置 → 关于 → 更新渠道」支持切换稳定版（Stable）与测试版（Beta）。\n\n发布平台：android, ios, macos, linux, windows。\niOS IPA 未签名，需要自行签名后安装。\nmacOS 推荐下载 DMG，打开后将 Origo X 拖入 Applications（应用程序）；ZIP 保留为备用完整包。\nTestFlight：https://testflight.apple.com/join/zxGMgZ5X\n\n源码指纹：`8ae6696992eadf07defc1735f421cd199ed46e33`；冻结标签：`codex/frozen-261202005`。",
-      "localizedDescription": "Open Reading（开元阅读）是一款本地优先、跨平台、开放书源的开源电子书阅读器，采用 Flutter 原生阅读引擎。",
-      "downloadURL": "https://github.com/miloquinn/origo-x/releases/download/v3.2.1%2B261202005/OrigoX-iOS-unsigned-3.2.1.ipa",
-      "iconURL": "https://raw.githubusercontent.com/829304/liano-app-store/main/appicon/Open-Reading.png",
-      "tintColor": "#000000",
-      "size": 52312888,
-      "versions": [
-        {
-          "version": "v3.2.1+261202005",
-          "date": "2026-12-02T08:06:01Z",
-          "localizedDescription": "# 元知（Origo X）3.2.1 正式版更新说明\n\n### 品牌焕新与更新体验升级\n- 中文品牌升级为「元知 - AI 知识空间」（桌面「元知」/ 英文 `Origo X`）。\n- 重设计「发现新版本」通透玻璃弹窗，优化版本对比展示与更新日志阅读体验。\n\n### 听书双半屏菜单重构与稳定性加固\n- 重构「听书控制」与「听书设置」双半屏菜单，新增快捷定时胶囊与全局 4 套可切换拖动条样式（粗胶囊 / 极简细条 / 刻度标尺 / 圆头导轨）。\n- 全面加固 iOS 听书后台跨章保活、Keychain 锁屏密钥迁移、云端预加载并发防重发及短句完成死锁修复。\n\n### 书源单行 HTML 正则超时修复\n- 优化书山聚合等单行 HTML 书源 `replaceRegex` 匹配与 HTML 块界隔离，避免回溯超时与跨段误删正文，超时后自动优雅降级保留正文。\n\n### 多端云同步实时推送与阅读进度一致性\n- 新增 V3 云同步前台实时事件推送通道，支持多端切书与阅读进度实时更新。\n- 打开书籍时非阻塞检查云端最新进度并支持底部「跳转」胶囊提示，优化冷启动流畅度，并对齐 V3 云空间明细巡检与「AI 文件」分类展示文案。\n\n### 阅读排版、查词翻译与下载优化\n- 支持可变字体 `300–700` 按步长 `10` 精细调节字重，完善文本行高与排版缓存一致性。\n- 书源阅读器与本地阅读器在「上下滚动」模式下的 TTS 朗读切句改为共享原地平滑跟随，消除切句白屏与加载闪烁。\n- 阅读器正文长按查词与翻译升级为极简半屏交互，支持系统词典与系统翻译一步直达及长按切换引擎，并修复同页二次选区动作卡死问题。\n- 优化在线书籍下载并发通道与重试恢复，下载任务页支持失败原因展示、一键重试与清理已完成任务。\n\n### AI 书源诊断修复、桌面小组件与更新渠道\n- 发现页书源加载失败卡片新增「用 AI 诊断并修复书源」直达入口，书架下拉刷新检查书源更新失败改为静默重试，排行榜支持屏蔽读者并升级独立「排行榜设置」页面。\n- 新增 iOS WidgetKit 与 Android AppWidget 四款桌面/锁屏小组件与多款 Liquid Glass 应用图标；Android 直装端「设置 → 关于 → 更新渠道」支持切换稳定版（Stable）与测试版（Beta）。\n\n发布平台：android, ios, macos, linux, windows。\niOS IPA 未签名，需要自行签名后安装。\nmacOS 推荐下载 DMG，打开后将 Origo X 拖入 Applications（应用程序）；ZIP 保留为备用完整包。\nTestFlight：https://testflight.apple.com/join/zxGMgZ5X\n\n源码指纹：`8ae6696992eadf07defc1735f421cd199ed46e33`；冻结标签：`codex/frozen-261202005`。",
-          "downloadURL": "https://github.com/miloquinn/origo-x/releases/download/v3.2.1%2B261202005/OrigoX-iOS-unsigned-3.2.1.ipa",
-          "size": 52312888
-        }
-      ]
-    },
-    {
       "name": "Pixiv-SwiftUI",
       "bundleIdentifier": "com.eslzzyl.PixivSwiftUI",
       "developerName": "Eslzzyl",
