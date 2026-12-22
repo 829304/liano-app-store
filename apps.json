@@ -311,6 +311,28 @@
           "size": 26787704
         }
       ]
+    },
+    {
+      "name": "Yuedu Reader",
+      "bundleIdentifier": "com.829304.yuedureader",
+      "developerName": "829304",
+      "version": "3.0.5",
+      "versionDate": "2026-12-22T12:30:37Z",
+      "versionDescription": "# Yuedu Reader v3.0.5\n\nYuedu Reader（阅读）是一个免费、独立的开源 iOS 阅读器，基于 CoreText 原生渲染 EPUB、TXT、Markdown、PDF、漫画、有声书与 RSS。所有功能已解锁，无需 Firebase、账号或网络后端配置；备份与同步仅使用 WebDAV 与本地备份。\n\n## 本次更新\n\n### 阅读体验\n\n- 优化本地 TXT 书籍二次打开：复用已保存的编码、章节索引和索引指纹缓存，跳过重复的编码探测、索引 JSON 解析和指纹计算，减少重新进入已读书籍时的等待。\n- 优化滚动阅读正文：纯 CoreText 书籍不再执行浏览器排版视口的无用计算；避免重复应用批注、朗读高亮和背景色；快速滚动或章节重新切片时取消已过时的 chunk 预构建任务。\n\n### 远端书库（OPDS / Calibre）\n\n- 打开已保存的远端书库时直接进入最新上架列表，排序方式与列表／网格显示收进右上角「⋯」菜单，选择会被记住。\n- 提升 OPDS 目录解析速度与稳定性：纯文本元数据快速路径、超时与瞬时错误重试、并发重复请求合并。\n- 修正同域 HTTPS 重定向可能被降级为 HTTP 的问题，并保留自定义端口。\n- EPUB 在支持 Range 的服务器上按需读取并缓存字节区间；其他格式与不支持 Range 的服务器会先缓存文件再阅读。\n\n### AI 助手\n\n- 新增 OpenCode Zen 与 OpenCode Go 供应商预设，并为其 `opencode.ai` 推理端点附带所需的会话请求头。\n\n### 本地化与显示名称\n\n- 补齐简体中文界面缺失的动态本地化键，并统一中国内地常用术语。\n- 本地化主屏幕应用名称，简体中文显示为「阅读」，繁体中文显示为「閱讀」。\n\n### 精简与清理\n\n- 移除上游 Firebase、账号网关、付费墙、反馈中心与 iCloud 同步／备份相关代码。\n- 免费独立版默认解锁全部功能，备份与同步仅保留 WebDAV 与本地备份。\n\n## 安装说明\n\n- 系统要求：iOS / iPadOS 17.0 或更高版本。\n- 本版本提供 **未签名 IPA**，请使用自己的 Apple ID 或证书签名后再安装（例如 SideStore、AltStore、Sideloadly 或 TrollStore 等工具）。\n- 应用包标识与品牌已独立，无需配置 Firebase；自签名分发请使用自己的签名配置。\n\n## 校验与产物\n\n- `YueduReader-3.0.5.ipa`：未签名 IPA 安装包。\n- `YueduReader-3.0.5.ipa.sha256`：对应的 SHA-256 校验文件。\n\n**完整变更**：https://github.com/829304/Yuedu-reader/compare/free-v3.0.4-build.4...v3.0.5\n\n## 构建信息\n\n- 版本：`3.0.5`（Build `19`）\n- 提交：`0e1f93d`\n- 文件：`YueduReader-3.0.5.ipa`、`YueduReader-3.0.5.ipa.sha256`\n\n### SHA-256\n\n```text\ncfe4751709fdceb0a5d29281c9ff537a912c3b016a97510f64f1f84cca6bcc48  YueduReader-3.0.5.ipa\n```\n",
+      "localizedDescription": "Yuedu Reader 阅读：开源 iOS 阅读器，CoreText 原生渲染 EPUB/TXT/Markdown/PDF/漫画/有声书/RSS；全部功能已解锁，无账号/无 Firebase，备份与同步仅用 WebDAV 与本地备份。",
+      "downloadURL": "https://github.com/829304/Yuedu-reader/releases/download/v3.0.5/YueduReader-3.0.5.ipa",
+      "iconURL": "https://raw.githubusercontent.com/829304/liano-app-store/main/appicon/YueduReader.png",
+      "tintColor": "#2563EB",
+      "size": 37613191,
+      "versions": [
+        {
+          "version": "3.0.5",
+          "date": "2026-12-22T12:30:37Z",
+          "localizedDescription": "# Yuedu Reader v3.0.5\n\nYuedu Reader（阅读）是一个免费、独立的开源 iOS 阅读器，基于 CoreText 原生渲染 EPUB、TXT、Markdown、PDF、漫画、有声书与 RSS。所有功能已解锁，无需 Firebase、账号或网络后端配置；备份与同步仅使用 WebDAV 与本地备份。\n\n## 本次更新\n\n### 阅读体验\n\n- 优化本地 TXT 书籍二次打开：复用已保存的编码、章节索引和索引指纹缓存，跳过重复的编码探测、索引 JSON 解析和指纹计算，减少重新进入已读书籍时的等待。\n- 优化滚动阅读正文：纯 CoreText 书籍不再执行浏览器排版视口的无用计算；避免重复应用批注、朗读高亮和背景色；快速滚动或章节重新切片时取消已过时的 chunk 预构建任务。\n\n### 远端书库（OPDS / Calibre）\n\n- 打开已保存的远端书库时直接进入最新上架列表，排序方式与列表／网格显示收进右上角「⋯」菜单，选择会被记住。\n- 提升 OPDS 目录解析速度与稳定性：纯文本元数据快速路径、超时与瞬时错误重试、并发重复请求合并。\n- 修正同域 HTTPS 重定向可能被降级为 HTTP 的问题，并保留自定义端口。\n- EPUB 在支持 Range 的服务器上按需读取并缓存字节区间；其他格式与不支持 Range 的服务器会先缓存文件再阅读。\n\n### AI 助手\n\n- 新增 OpenCode Zen 与 OpenCode Go 供应商预设，并为其 `opencode.ai` 推理端点附带所需的会话请求头。\n\n### 本地化与显示名称\n\n- 补齐简体中文界面缺失的动态本地化键，并统一中国内地常用术语。\n- 本地化主屏幕应用名称，简体中文显示为「阅读」，繁体中文显示为「閱讀」。\n\n### 精简与清理\n\n- 移除上游 Firebase、账号网关、付费墙、反馈中心与 iCloud 同步／备份相关代码。\n- 免费独立版默认解锁全部功能，备份与同步仅保留 WebDAV 与本地备份。\n\n## 安装说明\n\n- 系统要求：iOS / iPadOS 17.0 或更高版本。\n- 本版本提供 **未签名 IPA**，请使用自己的 Apple ID 或证书签名后再安装（例如 SideStore、AltStore、Sideloadly 或 TrollStore 等工具）。\n- 应用包标识与品牌已独立，无需配置 Firebase；自签名分发请使用自己的签名配置。\n\n## 校验与产物\n\n- `YueduReader-3.0.5.ipa`：未签名 IPA 安装包。\n- `YueduReader-3.0.5.ipa.sha256`：对应的 SHA-256 校验文件。\n\n**完整变更**：https://github.com/829304/Yuedu-reader/compare/free-v3.0.4-build.4...v3.0.5\n\n## 构建信息\n\n- 版本：`3.0.5`（Build `19`）\n- 提交：`0e1f93d`\n- 文件：`YueduReader-3.0.5.ipa`、`YueduReader-3.0.5.ipa.sha256`\n\n### SHA-256\n\n```text\ncfe4751709fdceb0a5d29281c9ff537a912c3b016a97510f64f1f84cca6bcc48  YueduReader-3.0.5.ipa\n```\n",
+          "downloadURL": "https://github.com/829304/Yuedu-reader/releases/download/v3.0.5/YueduReader-3.0.5.ipa",
+          "size": 37613191
+        }
+      ]
     }
   ]
 }
