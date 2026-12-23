@@ -1,8 +1,8 @@
 name: Sync All Apps Updates
 
+# 定时同步已改由本机 systemd timer 跑 scripts/sync.sh（Actions 的 schedule 延迟数小时，不可靠）。
+# 保留手动触发。
 on:
-  schedule:
-    - cron: '17 * * * *'
   workflow_dispatch:
   push:
     paths:
