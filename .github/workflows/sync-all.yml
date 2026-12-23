@@ -2,8 +2,7 @@ name: Sync All Apps Updates
 
 on:
   schedule:
-    - cron: '0 2 * * *'
-    - cron: '0 10 * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
   push:
     paths:
