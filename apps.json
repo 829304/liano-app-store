@@ -52,21 +52,21 @@
       "name": "PvZ Hybrid",
       "bundleIdentifier": "com.dey410.pvzhybrid",
       "developerName": "Dey410",
-      "version": "v0.31",
-      "versionDate": "2026-10-23T13:03:20Z",
-      "versionDescription": "[iOS/Mac]植物大战僵尸杂交版v0.31同步更新\n更新公告见官方",
+      "version": "v0.35.1",
+      "versionDate": "2026-12-28T04:15:16Z",
+      "versionDescription": "[iOS/Mac]植物大战僵尸杂交版v0.35.1同步更新\n\n**v0.35.1**\n- 同步官方v0.35.1（暂停菜单可以直接「查看图鉴」、新增卡牌提示等）\n- 官方这版改成了进关卡时才加载这一关要用的资源，苹果端同样生效\n- 官方这版压缩了一部分贴图，苹果端继续用原来的清晰贴图\n- 修复苹果端v0.35就有的一个问题：每出现一个植物或僵尸，后台都会报几条错，拖慢游戏\n- 之前的修复全部保留\n\n**下载**\n- iPhone/iPad（iOS 15及以上）：`PVZHybrid-ios-0.35.1-release-20261227.1-unsigned.ipa`，未签名，需要自签安装\n- Mac（Apple芯片）：`PVZHybrid-macos-arm64-0.35.1-release-20261227.1.dmg`\n- 可以直接覆盖安装，存档不会丢\n\n**注意**\n- 这版目前只在Mac上测过，还没在iPhone/iPad真机上测，遇到闪退欢迎反馈\n- 官方这版新增了Mod兼容检查，部分旧Mod可能会提示不兼容、无法加载，需要等Mod作者更新\n- 玉米加农炮很难触发不是苹果端的bug，官方设定的可点范围就比炮的画面小。点炮身中下部、两个轮子之间的位置，看到准星后再点目标。每次开炮后要装填35秒\n\n本移植版免费分享，严禁售卖。如果你是花钱买的，请找卖家退款。\n\n**SHA-256**\n```\nee6d6a9249ce49ae5adc3bca8bf4b5e9b9435993f7506bb79d1679d38007d0ae  PVZHybrid-ios-0.35.1-release-20261227.1-unsigned.ipa\n0afdad01de1e48ac6e0d6a54ff09dd0a7caef8eeac11321a0391921b4b9d271f  PVZHybrid-macos-arm64-0.35.1-release-20261227.1.dmg\n```",
       "localizedDescription": "植物大战僵尸杂交版 iOS 移植，尽享塔防乐趣。",
-      "downloadURL": "https://github.com/Dey410/PvZ-Hybrid-For-iOS/releases/download/v0.31/PVZHybrid-ios-0.31-release-20261023.1-unsigned.ipa",
+      "downloadURL": "https://github.com/Dey410/PvZ-Hybrid-For-iOS/releases/download/v0.35.1/PVZHybrid-ios-0.35.1-release-20261227.1-unsigned.ipa",
       "iconURL": "https://raw.githubusercontent.com/829304/liano-app-store/main/appicon/PVZH.png",
       "tintColor": "#000000",
-      "size": 522043902,
+      "size": 526029944,
       "versions": [
         {
-          "version": "v0.31",
-          "date": "2026-10-23T13:03:20Z",
-          "localizedDescription": "[iOS/Mac]植物大战僵尸杂交版v0.31同步更新\n更新公告见官方",
-          "downloadURL": "https://github.com/Dey410/PvZ-Hybrid-For-iOS/releases/download/v0.31/PVZHybrid-ios-0.31-release-20261023.1-unsigned.ipa",
-          "size": 522043902
+          "version": "v0.35.1",
+          "date": "2026-12-28T04:15:16Z",
+          "localizedDescription": "[iOS/Mac]植物大战僵尸杂交版v0.35.1同步更新\n\n**v0.35.1**\n- 同步官方v0.35.1（暂停菜单可以直接「查看图鉴」、新增卡牌提示等）\n- 官方这版改成了进关卡时才加载这一关要用的资源，苹果端同样生效\n- 官方这版压缩了一部分贴图，苹果端继续用原来的清晰贴图\n- 修复苹果端v0.35就有的一个问题：每出现一个植物或僵尸，后台都会报几条错，拖慢游戏\n- 之前的修复全部保留\n\n**下载**\n- iPhone/iPad（iOS 15及以上）：`PVZHybrid-ios-0.35.1-release-20261227.1-unsigned.ipa`，未签名，需要自签安装\n- Mac（Apple芯片）：`PVZHybrid-macos-arm64-0.35.1-release-20261227.1.dmg`\n- 可以直接覆盖安装，存档不会丢\n\n**注意**\n- 这版目前只在Mac上测过，还没在iPhone/iPad真机上测，遇到闪退欢迎反馈\n- 官方这版新增了Mod兼容检查，部分旧Mod可能会提示不兼容、无法加载，需要等Mod作者更新\n- 玉米加农炮很难触发不是苹果端的bug，官方设定的可点范围就比炮的画面小。点炮身中下部、两个轮子之间的位置，看到准星后再点目标。每次开炮后要装填35秒\n\n本移植版免费分享，严禁售卖。如果你是花钱买的，请找卖家退款。\n\n**SHA-256**\n```\nee6d6a9249ce49ae5adc3bca8bf4b5e9b9435993f7506bb79d1679d38007d0ae  PVZHybrid-ios-0.35.1-release-20261227.1-unsigned.ipa\n0afdad01de1e48ac6e0d6a54ff09dd0a7caef8eeac11321a0391921b4b9d271f  PVZHybrid-macos-arm64-0.35.1-release-20261227.1.dmg\n```",
+          "downloadURL": "https://github.com/Dey410/PvZ-Hybrid-For-iOS/releases/download/v0.35.1/PVZHybrid-ios-0.35.1-release-20261227.1-unsigned.ipa",
+          "size": 526029944
         }
       ]
     },
